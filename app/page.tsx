@@ -1,15 +1,5 @@
-import { Typography, Box } from "@mui/material";
-import Sidebar from "@/app/components/layout/Sidebar";
+import { redirect } from "next/navigation";
 
 export default function Home() {
-  return (
-    <>
-      <Box>
-        <Typography sx={{ color: "purple", fontSize: 20 }}>
-          huddle.io
-        </Typography>
-        <Sidebar />
-      </Box>
-    </>
-  );
+  redirect("/auth/login");
 }

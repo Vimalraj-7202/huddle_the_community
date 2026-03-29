@@ -1,9 +1,5 @@
-import { Typography } from "@mui/material";
+import DashboardContent from "@/app/components/dashboard/dashboard";
 
-export default function Dashboard() {
-  return (
-    <>
-      <Typography>Dashboard</Typography>
-    </>
-  );
+export default function DashboardPage() {
+  return <DashboardContent />;
 }
